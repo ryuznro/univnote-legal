@@ -32,7 +32,9 @@
   - Each time you use a feature, only what that feature needs is sent — for example the text of the
     table-of-contents pages, the paragraphs being translated, your question, the selected text and the
     text of the selected pages, images placed on those pages, the on-device transcript of a recording,
-    or an image of the area you selected with the lasso. Audio files are never sent.
+    an image of the area you selected with the lasso, or, for "Give AI a Task", the list of the note's
+    images, text boxes and handwriting (with their positions) together with the images and handwriting
+    areas the AI picks (handwriting as it looks on screen). Audio files are never sent.
   - Requests go directly from your device to the service you chose. They do not pass through UnivNote;
     the developer cannot see them and takes no fee. The service processes the data under its own
     privacy policy and terms, and charges you for usage directly.
@@ -101,7 +103,8 @@
     모든 기능이 다시 꺼집니다.
   - 기능을 쓸 때마다 그 기능에 필요한 내용만 전송됩니다 — 예: 목차 쪽의 글, 번역할 문단, 질문,
     고른 글과 고른 쪽의 글, 그 쪽에 붙인 그림, 기기 안에서 받아쓴 녹음의 글, 올가미로 고른 영역의
-    그림. 음성 파일은 전송하지 않습니다.
+    그림, "AI에게 시키기"에서는 노트의 그림·글 상자·손글씨 목록(자리)과 AI 가 고른 그림·손글씨
+    영역(손글씨는 화면에 보이는 그대로). 음성 파일은 전송하지 않습니다.
   - 요청은 사용자 기기에서 고른 서비스로 바로 갑니다. UnivNote 를 거치지 않으며 개발자는 그 내용을
     볼 수 없고 수수료도 받지 않습니다. 전송된 데이터는 그 서비스의 개인정보 처리방침과 약관에 따라
     처리되고, 요금은 그 서비스가 키 주인에게 직접 청구합니다.
