@@ -1,6 +1,6 @@
  # UnivNote Privacy Policy
 
-  Last updated: November 15, 2026
+  Last updated: November 16, 2026
 
   ## 1. Information We Collect
 
@@ -32,9 +32,15 @@
   - Each time you use a feature, only what that feature needs is sent — for example the text of the
     table-of-contents pages, the paragraphs being translated, your question, the selected text and the
     text of the selected pages, images placed on those pages, the on-device transcript of a recording,
-    an image of the area you selected with the lasso, or, for "Give AI a Task", the list of the note's
-    images, text boxes and handwriting (with their positions) together with the images and handwriting
-    areas the AI picks (handwriting as it looks on screen). Audio files are never sent.
+    an image of the area you selected with the lasso, the description you write when drawing a cover
+    or template (with earlier descriptions and pictures in the same window and, for a cover, the note's
+    title), or, for "Use AI", the list of the note's images,
+    text boxes and handwriting (with their positions) together with the images and handwriting areas
+    the AI picks (handwriting as it looks on screen). Audio files are never sent.
+  - When you ask "Use AI" to do things in the app (covers, templates, pages, notes, folders,
+    recordings), the names of the notes and folders in your library and the results of that work
+    (including page text and images from other notes, and text transcribed from recordings) are also
+    sent. Locked and hidden notes are left out of this list and of this work.
   - Requests go directly from your device to the service you chose. They do not pass through UnivNote;
     the developer cannot see them and takes no fee. The service processes the data under its own
     privacy policy and terms, and charges you for usage directly.
@@ -73,7 +79,7 @@
   
   # UnivNote 개인정보 처리방침                                                                             
                                                                                                            
-  최종 업데이트: 2026년 11월 15일                         
+  최종 업데이트: 2026년 11월 16일                         
 
   ## 1. 수집하는 정보                                                                                      
    
@@ -103,8 +109,13 @@
     모든 기능이 다시 꺼집니다.
   - 기능을 쓸 때마다 그 기능에 필요한 내용만 전송됩니다 — 예: 목차 쪽의 글, 번역할 문단, 질문,
     고른 글과 고른 쪽의 글, 그 쪽에 붙인 그림, 기기 안에서 받아쓴 녹음의 글, 올가미로 고른 영역의
-    그림, "AI에게 시키기"에서는 노트의 그림·글 상자·손글씨 목록(자리)과 AI 가 고른 그림·손글씨
-    영역(손글씨는 화면에 보이는 그대로). 음성 파일은 전송하지 않습니다.
+    그림, 표지·템플릿을 그릴 때 적은 설명(같은 창의 앞선 설명·받은 그림, 표지면
+    노트 제목도), "AI 사용하기"에서는 노트의 그림·글
+    상자·손글씨 목록(자리)과 AI 가 고른 그림·손글씨 영역(손글씨는 화면에 보이는 그대로). 음성 파일은
+    전송하지 않습니다.
+  - "AI 사용하기"에 앱 안의 일(표지·템플릿·쪽·노트·폴더·녹음)을 시키면 라이브러리의 노트·폴더 이름과
+    그 일의 결과(다른 노트의 쪽 글·그림, 녹음을 받아쓴 글 포함)도 전송됩니다. 잠긴·숨긴 노트는 이 목록과
+    일에서 빠집니다.
   - 요청은 사용자 기기에서 고른 서비스로 바로 갑니다. UnivNote 를 거치지 않으며 개발자는 그 내용을
     볼 수 없고 수수료도 받지 않습니다. 전송된 데이터는 그 서비스의 개인정보 처리방침과 약관에 따라
     처리되고, 요금은 그 서비스가 키 주인에게 직접 청구합니다.
