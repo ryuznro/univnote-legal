@@ -41,6 +41,21 @@
     recordings), the names of the notes and folders in your library and the results of that work
     (including page text and images from other notes, and text transcribed from recordings) are also
     sent. Locked and hidden notes are left out of this list and of this work.
+  - When you open "Use AI" from the library, the list of your notes (title, folder path, page count,
+    note type, favorite and mistake-note marks, last edited date) and folders (path, number of notes),
+    where you are looking, and today's date are sent from the start, along with the text, search
+    results and page images of the notes the AI picks; "Last 7 Days" also
+    sends your study time for those days (by date, note and folder) and the exam dates set on folders.
+    Locked and hidden notes are left out.
+  - When you compare a recording with your notes, the transcript is sent together with the recording's
+    name, the note's title, the recording's length, the text of the pages you wrote on, and images of
+    those whole pages (up to 20, handwriting as it looks on screen). When you create reference links,
+    short text excerpts from this note (sentences that mention figures, equations and tables, and the
+    lines they point to) are sent.
+  - The "Custom Instructions" you write (for all notes and for folders) are sent with every
+    "Use AI" request and recording comparison.
+  - "AI Image" for a cover sends the note's title, your description and the page shape to the image
+    generation feature of the service you chose.
   - Requests go directly from your device to the service you chose. They do not pass through UnivNote;
     the developer cannot see them and takes no fee. The service processes the data under its own
     privacy policy and terms, and charges you for usage directly.
@@ -116,6 +131,16 @@
   - "AI 사용하기"에 앱 안의 일(표지·템플릿·쪽·노트·폴더·녹음)을 시키면 라이브러리의 노트·폴더 이름과
     그 일의 결과(다른 노트의 쪽 글·그림, 녹음을 받아쓴 글 포함)도 전송됩니다. 잠긴·숨긴 노트는 이 목록과
     일에서 빠집니다.
+  - 라이브러리에서 "AI 사용하기"를 열면 처음부터 노트 목록(제목·폴더 경로·쪽 수·노트 종류·즐겨찾기·
+    오답노트 표시·마지막으로 고친 날짜)과 폴더 목록(경로·노트 수), 지금 보고 있는 곳, 오늘 날짜가
+    전송되고, AI가 고른 노트의 글·검색 결과·쪽 그림도 전송됩니다. "지난 7일 돌아보기"는 그 기간의 공부 시간(날짜·노트·폴더별)과 폴더에 정한 시험일도
+    보냅니다. 잠긴·숨긴 노트는 빠집니다.
+  - 녹음과 필기를 견줄 때는 받아쓴 글과 함께 녹음 이름·노트 제목·녹음 길이, 필기한 쪽의 글과 그 쪽
+    전체의 그림(최대 20장, 손글씨는 화면에 보이는 그대로)이 전송됩니다. 참조 링크를 만들 때는 이 노트의
+    그림·식·표를 가리키는 문장과 그 대상 줄의 짧은 글 조각이 전송됩니다.
+  - 사용자가 적은 "늘 붙일 말"(모든 노트용·폴더용 지시)은 "AI 사용하기"와 녹음 견주기 요청마다 함께
+    전송됩니다.
+  - 표지의 "AI 이미지"는 노트 제목·적은 설명·쪽 모양을 고른 서비스의 그림 생성 기능으로 보냅니다.
   - 요청은 사용자 기기에서 고른 서비스로 바로 갑니다. UnivNote 를 거치지 않으며 개발자는 그 내용을
     볼 수 없고 수수료도 받지 않습니다. 전송된 데이터는 그 서비스의 개인정보 처리방침과 약관에 따라
     처리되고, 요금은 그 서비스가 키 주인에게 직접 청구합니다.
