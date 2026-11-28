@@ -1,6 +1,6 @@
  # UnivNote Privacy Policy
 
-  Last updated: November 16, 2026
+  Last updated: November 29, 2026
 
   ## 1. Information We Collect
 
@@ -54,6 +54,9 @@
     lines they point to) are sent.
   - The "Custom Instructions" you write (for all notes and for folders) are sent with every
     "Use AI" request and recording comparison.
+  - Pictures you attach to the "Use AI" request field yourself (from Photos or Files, or pasted; up to 10
+    per request) are sent with the request you send from that field. They are not sent again with later
+    requests and are not saved by the app.
   - "AI Image" for a cover sends the note's title, your description and the page shape to the image
     generation feature of the service you chose.
   - Requests go directly from your device to the service you chose. They do not pass through UnivNote;
@@ -94,7 +97,7 @@
   
   # UnivNote 개인정보 처리방침                                                                             
                                                                                                            
-  최종 업데이트: 2026년 11월 16일                         
+  최종 업데이트: 2026년 11월 29일                         
 
   ## 1. 수집하는 정보                                                                                      
    
@@ -140,6 +143,8 @@
     그림·식·표를 가리키는 문장과 그 대상 줄의 짧은 글 조각이 전송됩니다.
   - 사용자가 적은 "늘 붙일 말"(모든 노트용·폴더용 지시)은 "AI 사용하기"와 녹음 견주기 요청마다 함께
     전송됩니다.
+  - "AI 사용하기" 입력 칸에 사용자가 직접 붙인 그림(사진·파일에서 고르거나 붙여넣은 것, 요청 하나에 최대
+    10장)은 그 입력 칸에서 보내는 요청과 함께 전송됩니다. 다음 요청에 다시 보내지 않고 앱에 저장하지도 않습니다.
   - 표지의 "AI 이미지"는 노트 제목·적은 설명·쪽 모양을 고른 서비스의 그림 생성 기능으로 보냅니다.
   - 요청은 사용자 기기에서 고른 서비스로 바로 갑니다. UnivNote 를 거치지 않으며 개발자는 그 내용을
     볼 수 없고 수수료도 받지 않습니다. 전송된 데이터는 그 서비스의 개인정보 처리방침과 약관에 따라
