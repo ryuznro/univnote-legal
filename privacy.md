@@ -1,14 +1,16 @@
  # UnivNote Privacy Policy
 
-  Last updated: November 29, 2026
+  Last updated: December 11, 2026
 
   ## 1. Information We Collect
 
-  UnivNote does not collect any personal information.
-  
+  UnivNote does not collect identity information such as your name, email address or contacts.
+
   - No sign-up required
-  - UnivNote has no servers of its own; nothing is sent to the developer
-  - Data leaves your device only through a feature you turn on yourself (see section 3)
+  - Your notes, handwriting and recordings are never sent to the developer
+  - Data leaves your device only through a feature you turn on yourself (see sections 3 and 4)
+  - Only when you use AI Credits (section 4) does a UnivNote server keep a credit balance ledger. The ledger
+    is not linked to your name, email address or Apple Account
   - No advertising or analytics SDK used
 
   ## 2. Data Storage Location
@@ -21,9 +23,9 @@
 
   The UnivNote developer cannot access this data.
 
-  ## 3. AI Services You Choose (AI API)
+  ## 3. AI Services You Choose (My API Keys)
 
-  UnivNote has no built-in AI. In Settings › Use AI API you can choose an AI service (for example
+  AI features are off by default. In Settings › AI › My API Keys you can choose an AI service (for example
   Anthropic, OpenAI, Google Gemini, OpenRouter, DeepSeek, or a server on your own computer such as
   Ollama), enter your own API key, and turn on individual features. Nothing is sent until you do.
 
@@ -59,35 +61,68 @@
     requests and are not saved by the app.
   - "AI Image" for a cover sends the note's title, your description and the page shape to the image
     generation feature of the service you chose.
-  - Requests go directly from your device to the service you chose. They do not pass through UnivNote;
-    the developer cannot see them and takes no fee. The service processes the data under its own
-    privacy policy and terms, and charges you for usage directly.
+  - When you use your own API key, requests go directly from your device to the service you chose. They do
+    not pass through UnivNote; the developer cannot see them and takes no fee. The service processes the data
+    under its own privacy policy and terms, and charges you for usage directly.
   - Your API key is stored only in this device's Keychain. It is not synced to other devices or sent
     anywhere except to that service.
 
-  ## 4. System Permissions
+  ## 4. AI Credits
+
+  If you buy credits in Settings › AI › AI Credits, you can use the AI features in section 3 without an API
+  key. This is optional. What each feature sends is the same as in section 3; only the route differs.
+
+  - Requests sent with credits (the text and images that go with your question) pass through the UnivNote
+    relay server (operated on Cloudflare) and the routing service OpenRouter to the company behind the model
+    you chose (OpenAI, Google or Anthropic) or a cloud that runs that model (Microsoft Azure, Amazon Bedrock,
+    Google Cloud), and are used only to produce the answer.
+  - The relay server does not store or log questions, answers or images. We ask the routing service and the
+    AI companies to use only routes that do not retain request content and do not use it for training.
+    However, with some models, requests flagged by that company's safety systems may be kept by that company
+    for a limited time to investigate abuse.
+  - To manage your balance, the relay server keeps only the following: a random wallet number created on your
+    device, your credit purchase records (Apple transaction number, product, time, refund status), usage
+    records for your most recent 100 requests (time, model name, usage, credits deducted), and your remaining
+    credits.
+  - This information is not linked to your name, email address or Apple Account. It is not used for
+    advertising or tracking, and it is not sold or shared.
+  - The server's operational logs contain only the request type, result code, model name, usage and duration,
+    and are deleted after at most 7 days. Your IP address is not logged.
+  - The wallet secret (the key that spends your balance) is kept only in your iCloud Keychain, so devices on
+    the same Apple Account share it. The server does not store this secret.
+  - When you open Settings › AI, the list of models and prices is fetched from the relay server. That request
+    contains no wallet number and no note content.
+  - When the status of a purchase changes, for example a refund, Apple notifies the relay server of that
+    transaction.
+  - Credits never expire, so the ledger is kept for as long as the wallet exists.
+
+  ## 5. System Permissions
 
   - Photo Library (optional): Used when inserting photos into notes. Read-only access.
   
-  ## 5. Payment Information
+  ## 6. Payment Information
 
   In-App Purchase transactions are processed by Apple's App Store. UnivNote cannot access
   payment information (such as card numbers).
 
-  ## 6. Diagnostic Data
+  When you buy AI Credits, the transaction information signed by Apple (transaction number, product, time) is
+  sent to the relay server and used to add your credits (section 4). It contains no payment method
+  information such as card numbers.
+
+  ## 7. Diagnostic Data
 
   Crash and performance diagnostics collected through iOS standard MetricKit are sent via email
   only with user consent. No automatic transmission.
 
-  ## 7. Child Protection
+  ## 8. Child Protection
 
   UnivNote does not collect data from children under 13 years of age.
 
-  ## 8. Changes
+  ## 9. Changes
 
   If this policy changes, it will be posted on this page along with an app update.
 
-  ## 9. Contact
+  ## 10. Contact
   
   Questions: ryuznro@gmail.com
   
@@ -97,16 +132,17 @@
   
   # UnivNote 개인정보 처리방침                                                                             
                                                                                                            
-  최종 업데이트: 2026년 11월 29일                         
+  최종 업데이트: 2026년 12월 11일
 
   ## 1. 수집하는 정보                                                                                      
    
-  UnivNote는 사용자의 개인정보를 **수집하지 않습니다**.                                                    
-                                                         
+  UnivNote 는 이름·이메일·연락처 같은 신원 정보를 **수집하지 않습니다**.
+
   - 회원가입 없음
-  - UnivNote 는 자체 서버가 없으며 개발자에게 아무것도 전송되지 않음
-  - 사용자가 직접 켠 기능을 통해서만 데이터가 기기 밖으로 나감(3항)
-  - 광고/분석 SDK 미사용                                                                                   
+  - 노트·필기·녹음은 개발자에게 전송되지 않음
+  - 사용자가 직접 켠 기능을 통해서만 데이터가 기기 밖으로 나감(3·4항)
+  - AI 이용권(4항)을 쓸 때만 UnivNote 서버가 이용권 잔액 장부를 보관함. 이 장부는 이름·이메일·Apple 계정과 연결되지 않음
+  - 광고/분석 SDK 미사용
    
   ## 2. 데이터 저장 위치                                                                                   
                                                          
@@ -117,9 +153,9 @@
                                                                                                            
   UnivNote 개발자는 이 데이터에 접근할 수 없습니다.
                                                                                                            
-  ## 3. 사용자가 고른 AI 서비스 (AI API)
+  ## 3. 사용자가 고른 AI 서비스 (내 API 키)
 
-  UnivNote 에는 내장 AI 가 없습니다. 설정 › AI API 사용에서 AI 서비스(예: Anthropic, OpenAI,
+  AI 기능은 기본으로 꺼져 있습니다. 설정 › AI › 내 API 키에서 AI 서비스(예: Anthropic, OpenAI,
   Google Gemini, OpenRouter, DeepSeek, 또는 Ollama 같은 내 컴퓨터의 서버)를 고르고 본인의 API 키를
   넣은 뒤 기능을 하나씩 켤 수 있습니다. 켜기 전에는 아무것도 전송되지 않습니다.
 
@@ -146,33 +182,61 @@
   - "AI 사용하기" 입력 칸에 사용자가 직접 붙인 그림(사진·파일에서 고르거나 붙여넣은 것, 요청 하나에 최대
     10장)은 그 입력 칸에서 보내는 요청과 함께 전송됩니다. 다음 요청에 다시 보내지 않고 앱에 저장하지도 않습니다.
   - 표지의 "AI 이미지"는 노트 제목·적은 설명·쪽 모양을 고른 서비스의 그림 생성 기능으로 보냅니다.
-  - 요청은 사용자 기기에서 고른 서비스로 바로 갑니다. UnivNote 를 거치지 않으며 개발자는 그 내용을
+  - 내 API 키로 쓸 때 요청은 사용자 기기에서 고른 서비스로 바로 갑니다. UnivNote 를 거치지 않으며 개발자는 그 내용을
     볼 수 없고 수수료도 받지 않습니다. 전송된 데이터는 그 서비스의 개인정보 처리방침과 약관에 따라
     처리되고, 요금은 그 서비스가 키 주인에게 직접 청구합니다.
   - API 키는 이 기기의 키체인에만 저장됩니다. 다른 기기와 동기화되지 않고 그 서비스 외에는 어디로도
     전송되지 않습니다.
 
-  ## 4. 시스템 권한                                                                                        
+  ## 4. AI 이용권
+
+  설정 › AI › 이용권에서 크레딧을 사면 API 키 없이 3항의 AI 기능을 쓸 수 있습니다. 선택 기능이며,
+  기능마다 무엇이 전송되는지는 3항과 같고 가는 길만 다릅니다.
+
+  - 이용권으로 보낸 요청(질문과 함께 가는 글·그림)은 UnivNote 중계 서버(Cloudflare 에서 운영)와 중개 서비스
+    OpenRouter 를 거쳐, 고른 모델의 회사(OpenAI·Google·Anthropic) 또는 그 모델을 운영하는 클라우드(Microsoft
+    Azure·Amazon Bedrock·Google Cloud)로 전달되어 답을 만드는 데만 쓰입니다.
+  - 중계 서버는 질문·답·그림을 저장하거나 기록하지 않습니다. 중개 서비스와 AI 회사에는 요청 내용을 보관하지
+    않고 학습에 쓰지 않는 경로만 쓰도록 요청합니다. 다만 일부 모델에서는 그 회사의 안전 장치가 걸러 낸 요청이
+    악용 조사를 위해 그 회사에 한동안 보관될 수 있습니다.
+  - 잔액을 관리하려고 중계 서버가 보관하는 것은 다음뿐입니다: 기기가 만든 무작위 지갑 번호, 이용권 구입
+    기록(Apple 거래 번호·상품·시각·환불 여부), 최근 요청 100건의 사용 기록(시각·모델 이름·사용량·차감된
+    크레딧), 남은 크레딧.
+  - 이 정보는 이름·이메일·Apple 계정과 연결되지 않습니다. 광고나 추적에 쓰지 않고, 팔거나 다른 곳에 넘기지
+    않습니다.
+  - 서버의 운영 기록에는 요청 종류·결과 코드·모델 이름·사용량·걸린 시간만 남고 최대 7일 뒤 지워집니다.
+    접속 IP 주소는 기록하지 않습니다.
+  - 지갑의 비밀(잔액을 쓰는 열쇠)은 사용자의 iCloud 키체인에만 있어 같은 Apple 계정의 기기끼리 이어 씁니다.
+    서버는 이 비밀을 저장하지 않습니다.
+  - 설정 › AI 화면을 열면 모델과 값 목록을 중계 서버에서 받아 옵니다. 이 요청에는 지갑 번호나 노트 내용이
+    들어가지 않습니다.
+  - 환불처럼 거래 상태가 바뀌면 Apple 이 그 거래 정보를 중계 서버에 알립니다.
+  - 크레딧은 만료되지 않으므로 장부는 지갑이 있는 동안 보관합니다.
+
+  ## 5. 시스템 권한
    
   - **사진 라이브러리** (선택): 노트에 사진 삽입 시 사용. 읽기 전용.                                       
                                                          
-  ## 5. 결제 정보
+  ## 6. 결제 정보
 
   In-App Purchase 결제는 Apple의 App Store가 처리합니다. UnivNote는 결제 정보(카드 번호   
   등)에 접근할 수 없습니다.
                                                                                                            
-  ## 6. 진단 데이터                                      
+  AI 이용권을 사면 Apple 이 서명한 거래 정보(거래 번호·상품·시각)가 중계 서버로 전송되어 크레딧을 넣는 데
+  쓰입니다(4항). 여기에 카드 번호 같은 결제 수단 정보는 들어 있지 않습니다.
+
+  ## 7. 진단 데이터
 
   iOS 표준 MetricKit으로 수집된 크래시/성능 진단은 사용자 동의 시에만 이메일로 전송됩니다. 자동 전송 없음. 
    
-  ## 7. 어린이 보호                                                                                        
+  ## 8. 어린이 보호
                                                          
   UnivNote는 13세 미만 어린이를 대상으로 데이터를 수집하지 않습니다.                                       
    
-  ## 8. 변경 사항                                                                                          
+  ## 9. 변경 사항
                                                          
   본 방침이 변경되면 앱 업데이트와 함께 본 페이지에 게시합니다.                                            
    
-  ## 9. 문의                                                                                               
+  ## 10. 문의
                                                          
   질문 사항: ryuznro@gmail.com
