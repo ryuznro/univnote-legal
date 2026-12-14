@@ -20,8 +20,9 @@
 
   - Local storage: iPad/iPhone internal storage
   - iCloud Drive: When enabled by the user, in the user's own Apple ID iCloud container
-  - Text transcribed on the device from a recording is stored on that device only. It is not uploaded to iCloud
-    and is not included in backups or in notes you send. It is removed when you delete the recording or lock the note.
+  - Text transcribed from a recording (by the AI service you chose, see section 3) is stored only on the device
+    that asked for it. It is not uploaded to iCloud and is not included in backups or in notes you send. It is
+    removed when you delete the recording or lock the note.
 
   The UnivNote developer cannot access this data.
 
@@ -35,12 +36,19 @@
     asks for your consent. If you switch to another service, every feature is turned off again.
   - Each time you use a feature, only what that feature needs is sent — for example the text of the
     table-of-contents pages, the paragraphs being translated, your question, the selected text and the
-    text of the selected pages, images placed on those pages, the on-device transcript of a recording,
+    text of the selected pages, images placed on those pages, the transcript of a recording,
     an image of the area you selected with the lasso, the description you write when drawing a cover
     or template (with earlier descriptions and pictures in the same window and, for a cover, the note's
     title), or, for "Use AI", the list of the note's images,
     text boxes and handwriting (with their positions) together with the images and handwriting areas
-    the AI picks (handwriting as it looks on screen). Audio files are never sent.
+    the AI picks (handwriting as it looks on screen).
+  - A recording's audio is sent only to transcribe it, and only after you turn on "Transcribe Recordings"
+    (Settings › AI › Recording). The app shows which service receives the audio and asks for
+    this consent separately from the other features. The audio then goes to that service each time you use
+    a feature that needs the text of a recording that has not been transcribed on this device yet (for example AI
+    Summary Note, Find What I Missed with AI, and asking an AI connected from your Mac to transcribe). A
+    recording that has already been transcribed is not sent again. If the service you chose does not accept
+    audio, nothing is sent and the app says so. Audio is not sent through AI Credits (section 4).
   - When you ask "Use AI" to do things in the app (covers, templates, pages, notes, folders,
     recordings), the names of the notes and folders in your library and the results of that work
     (including page text and images from other notes, and text transcribed from recordings) are also
@@ -152,7 +160,7 @@
    
   - 로컬 저장: iPad/iPhone 내부 저장소                                                                     
   - iCloud Drive: 사용자가 토글 활성화 시, 본인 Apple ID 의 iCloud 컨테이너
-  - 녹음을 기기 안에서 받아쓴 글은 받아쓴 기기에만 저장되며, iCloud·백업·보낸 노트에 포함되지 않습니다. 녹음을 지우거나 노트를 잠그면 함께 지워집니다.
+  - 녹음을 받아쓴 글(사용자가 고른 AI 서비스가 받아씀, 3항)은 받아쓰기를 청한 기기에만 저장되며, iCloud·백업·보낸 노트에 포함되지 않습니다. 녹음을 지우거나 노트를 잠그면 함께 지워집니다.
                                                                                                            
   UnivNote 개발자는 이 데이터에 접근할 수 없습니다.
                                                                                                            
@@ -165,11 +173,16 @@
   - 기능을 켤 때 어느 서비스로 무엇이 전송되는지 보여 주고 동의를 받습니다. 다른 서비스로 바꾸면
     모든 기능이 다시 꺼집니다.
   - 기능을 쓸 때마다 그 기능에 필요한 내용만 전송됩니다 — 예: 목차 쪽의 글, 번역할 문단, 질문,
-    고른 글과 고른 쪽의 글, 그 쪽에 붙인 그림, 기기 안에서 받아쓴 녹음의 글, 올가미로 고른 영역의
+    고른 글과 고른 쪽의 글, 그 쪽에 붙인 그림, 녹음을 받아쓴 글, 올가미로 고른 영역의
     그림, 표지·템플릿을 그릴 때 적은 설명(같은 창의 앞선 설명·받은 그림, 표지면
     노트 제목도), "AI 사용하기"에서는 노트의 그림·글
-    상자·손글씨 목록(자리)과 AI 가 고른 그림·손글씨 영역(손글씨는 화면에 보이는 그대로). 음성 파일은
-    전송하지 않습니다.
+    상자·손글씨 목록(자리)과 AI 가 고른 그림·손글씨 영역(손글씨는 화면에 보이는 그대로).
+  - 녹음의 음성은 받아쓰기 위해서만, 사용자가 "녹음 받아쓰기"(설정 › AI › 녹음)를 켠 뒤에만
+    전송됩니다. 켤 때 음성이 어느 서비스로 가는지 보여 주고, 다른 기능과 따로 동의를 받습니다. 그 뒤로는
+    이 기기에서 아직 받아쓰지 않은 녹음의 글이 필요한 기능(예: AI 정리 노트, AI로 빠뜨린 것 찾기, Mac 에서
+    연결한 AI 에게 받아쓰기를 시킬 때)을 쓸 때마다 그 녹음의 음성이 그 서비스로 전송됩니다. 이미 받아쓴
+    녹음은 다시 보내지 않습니다. 고른 서비스가 음성을 받지 않으면 아무것도 보내지 않고 그렇다고 알립니다.
+    AI 이용권(4항)으로는 음성을 보내지 않습니다.
   - "AI 사용하기"에 앱 안의 일(표지·템플릿·쪽·노트·폴더·녹음)을 시키면 라이브러리의 노트·폴더 이름과
     그 일의 결과(다른 노트의 쪽 글·그림, 녹음을 받아쓴 글 포함)도 전송됩니다. 잠긴·숨긴 노트는 이 목록과
     일에서 빠집니다.
