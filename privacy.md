@@ -1,6 +1,6 @@
  # UnivNote Privacy Policy
 
-  Last updated: December 11, 2026
+  Last updated: December 14, 2026
 
   ## 1. Information We Collect
 
@@ -20,6 +20,8 @@
 
   - Local storage: iPad/iPhone internal storage
   - iCloud Drive: When enabled by the user, in the user's own Apple ID iCloud container
+  - Text transcribed on the device from a recording is stored on that device only. It is not uploaded to iCloud
+    and is not included in backups or in notes you send. It is removed when you delete the recording or lock the note.
 
   The UnivNote developer cannot access this data.
 
@@ -132,7 +134,7 @@
   
   # UnivNote 개인정보 처리방침                                                                             
                                                                                                            
-  최종 업데이트: 2026년 12월 11일
+  최종 업데이트: 2026년 12월 14일
 
   ## 1. 수집하는 정보                                                                                      
    
@@ -150,6 +152,7 @@
    
   - 로컬 저장: iPad/iPhone 내부 저장소                                                                     
   - iCloud Drive: 사용자가 토글 활성화 시, 본인 Apple ID 의 iCloud 컨테이너
+  - 녹음을 기기 안에서 받아쓴 글은 받아쓴 기기에만 저장되며, iCloud·백업·보낸 노트에 포함되지 않습니다. 녹음을 지우거나 노트를 잠그면 함께 지워집니다.
                                                                                                            
   UnivNote 개발자는 이 데이터에 접근할 수 없습니다.
                                                                                                            
