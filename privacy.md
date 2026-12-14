@@ -7,7 +7,8 @@
   UnivNote does not collect identity information such as your name, email address or contacts.
 
   - No sign-up required
-  - Your notes, handwriting and recordings are never sent to the developer
+  - The developer does not keep your notes, handwriting or recordings. What you send with AI Credits
+    (section 4) passes through a UnivNote relay server on its way to the AI company and is not stored there
   - Data leaves your device only through a feature you turn on yourself (see sections 3 and 4)
   - Only when you use AI Credits (section 4) does a UnivNote server keep a credit balance ledger. The ledger
     is not linked to your name, email address or Apple Account
@@ -48,7 +49,8 @@
     a feature that needs the text of a recording that has not been transcribed on this device yet (for example AI
     Summary Note, Find What I Missed with AI, and asking an AI connected from your Mac to transcribe). A
     recording that has already been transcribed is not sent again. If the service you chose does not accept
-    audio, nothing is sent and the app says so. Audio is not sent through AI Credits (section 4).
+    audio, nothing is sent and the app says so. If the service is AI Credits, the audio takes the route in
+    section 4.
   - When you ask "Use AI" to do things in the app (covers, templates, pages, notes, folders,
     recordings), the names of the notes and folders in your library and the results of that work
     (including page text and images from other notes, and text transcribed from recordings) are also
@@ -86,18 +88,24 @@
     relay server (operated on Cloudflare) and the routing service OpenRouter to the company behind the model
     you chose (OpenAI, Google or Anthropic) or a cloud that runs that model (Microsoft Azure, Amazon Bedrock,
     Google Cloud), and are used only to produce the answer.
-  - The relay server does not store or log questions, answers or images. We ask the routing service and the
+  - If you transcribe recordings with credits ("Transcribe Recordings" in section 3, which has its own
+    consent), the recording's audio passes through the UnivNote relay server and OpenRouter to Mistral, the
+    company that runs the transcription model, and is used only to produce the transcript. The app names
+    these recipients when it asks for that consent, and asks again if the company changes. Buying credits
+    does not turn this on. If your remaining credits do not cover the length of a recording, none of its
+    audio is sent.
+  - The relay server does not store or log questions, answers, images, audio or transcripts. We ask the routing service and the
     AI companies to use only routes that do not retain request content and do not use it for training.
     However, with some models, requests flagged by that company's safety systems may be kept by that company
     for a limited time to investigate abuse.
   - To manage your balance, the relay server keeps only the following: a random wallet number created on your
     device, your credit purchase records (Apple transaction number, product, time, refund status), usage
-    records for your most recent 100 requests (time, model name, usage, credits deducted), and your remaining
-    credits.
+    records for your most recent 100 requests (time, model name, usage — for a transcription, the length of
+    the audio — and credits deducted), and your remaining credits.
   - This information is not linked to your name, email address or Apple Account. It is not used for
     advertising or tracking, and it is not sold or shared.
-  - The server's operational logs contain only the request type, result code, model name, usage and duration,
-    and are deleted after at most 7 days. Your IP address is not logged.
+  - The server's operational logs contain only the request type, result code, model name, usage (for a
+    transcription, the audio's length and file size) and duration, and are deleted after at most 7 days. Your IP address is not logged.
   - The wallet secret (the key that spends your balance) is kept only in your iCloud Keychain, so devices on
     the same Apple Account share it. The server does not store this secret.
   - When you open Settings › AI, the list of models and prices is fetched from the relay server. That request
@@ -149,7 +157,8 @@
   UnivNote 는 이름·이메일·연락처 같은 신원 정보를 **수집하지 않습니다**.
 
   - 회원가입 없음
-  - 노트·필기·녹음은 개발자에게 전송되지 않음
+  - 노트·필기·녹음을 개발자가 보관하지 않음. AI 이용권(4항)으로 보낸 것은 AI 회사로 가는 길에 UnivNote 중계
+    서버를 지나가지만 거기 저장되지 않음
   - 사용자가 직접 켠 기능을 통해서만 데이터가 기기 밖으로 나감(3·4항)
   - AI 이용권(4항)을 쓸 때만 UnivNote 서버가 이용권 잔액 장부를 보관함. 이 장부는 이름·이메일·Apple 계정과 연결되지 않음
   - 광고/분석 SDK 미사용
@@ -182,7 +191,7 @@
     이 기기에서 아직 받아쓰지 않은 녹음의 글이 필요한 기능(예: AI 정리 노트, AI로 빠뜨린 것 찾기, Mac 에서
     연결한 AI 에게 받아쓰기를 시킬 때)을 쓸 때마다 그 녹음의 음성이 그 서비스로 전송됩니다. 이미 받아쓴
     녹음은 다시 보내지 않습니다. 고른 서비스가 음성을 받지 않으면 아무것도 보내지 않고 그렇다고 알립니다.
-    AI 이용권(4항)으로는 음성을 보내지 않습니다.
+    고른 서비스가 AI 이용권이면 음성은 4항의 길로 갑니다.
   - "AI 사용하기"에 앱 안의 일(표지·템플릿·쪽·노트·폴더·녹음)을 시키면 라이브러리의 노트·폴더 이름과
     그 일의 결과(다른 노트의 쪽 글·그림, 녹음을 받아쓴 글 포함)도 전송됩니다. 잠긴·숨긴 노트는 이 목록과
     일에서 빠집니다.
@@ -212,15 +221,20 @@
   - 이용권으로 보낸 요청(질문과 함께 가는 글·그림)은 UnivNote 중계 서버(Cloudflare 에서 운영)와 중개 서비스
     OpenRouter 를 거쳐, 고른 모델의 회사(OpenAI·Google·Anthropic) 또는 그 모델을 운영하는 클라우드(Microsoft
     Azure·Amazon Bedrock·Google Cloud)로 전달되어 답을 만드는 데만 쓰입니다.
-  - 중계 서버는 질문·답·그림을 저장하거나 기록하지 않습니다. 중개 서비스와 AI 회사에는 요청 내용을 보관하지
+  - 이용권으로 녹음을 받아쓰면(3항의 "녹음 받아쓰기" — 따로 동의를 받습니다) 그 녹음의 음성이 UnivNote 중계
+    서버와 OpenRouter 를 거쳐 받아쓰기 모델을 운영하는 회사 Mistral 로 전달되어 받아쓴 글을 만드는 데만
+    쓰입니다. 동의를 받을 때 이 받는 곳들을 이름으로 보여 주고, 회사가 바뀌면 다시 묻습니다. 이용권을 사는
+    것만으로는 켜지지 않습니다. 남은 크레딧이 녹음 길이에 모자라면 그 녹음의 음성은 보내지 않습니다.
+  - 중계 서버는 질문·답·그림·음성·받아쓴 글을 저장하거나 기록하지 않습니다. 중개 서비스와 AI 회사에는 요청 내용을 보관하지
     않고 학습에 쓰지 않는 경로만 쓰도록 요청합니다. 다만 일부 모델에서는 그 회사의 안전 장치가 걸러 낸 요청이
     악용 조사를 위해 그 회사에 한동안 보관될 수 있습니다.
   - 잔액을 관리하려고 중계 서버가 보관하는 것은 다음뿐입니다: 기기가 만든 무작위 지갑 번호, 이용권 구입
-    기록(Apple 거래 번호·상품·시각·환불 여부), 최근 요청 100건의 사용 기록(시각·모델 이름·사용량·차감된
-    크레딧), 남은 크레딧.
+    기록(Apple 거래 번호·상품·시각·환불 여부), 최근 요청 100건의 사용 기록(시각·모델 이름·사용량 — 받아쓰기는
+    음성 길이 — ·차감된 크레딧), 남은 크레딧.
   - 이 정보는 이름·이메일·Apple 계정과 연결되지 않습니다. 광고나 추적에 쓰지 않고, 팔거나 다른 곳에 넘기지
     않습니다.
-  - 서버의 운영 기록에는 요청 종류·결과 코드·모델 이름·사용량·걸린 시간만 남고 최대 7일 뒤 지워집니다.
+  - 서버의 운영 기록에는 요청 종류·결과 코드·모델 이름·사용량(받아쓰기는 음성 길이와 파일 크기)·걸린 시간만
+    남고 최대 7일 뒤 지워집니다.
     접속 IP 주소는 기록하지 않습니다.
   - 지갑의 비밀(잔액을 쓰는 열쇠)은 사용자의 iCloud 키체인에만 있어 같은 Apple 계정의 기기끼리 이어 씁니다.
     서버는 이 비밀을 저장하지 않습니다.
